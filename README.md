@@ -442,7 +442,7 @@ url('./images/cover.jpeg') center/cover;
   </div>
 
   <div class="gallery-item">
-    <img src="./images/photo7.jpeg" alt="Our memory 7" loading="lazy">
+    <img src="./images/photo 7.jpeg" alt="Our memory 7" loading="lazy">
     <span class="photo-number">MEMORY 07</span>
   </div>
 
@@ -470,22 +470,6 @@ url('./images/cover.jpeg') center/cover;
     <img src="./images/photo12.jpeg" alt="Our memory 12" loading="lazy">
     <span class="photo-number">MEMORY 12</span>
   </div>
-
-  <div class="gallery-item">
-    <img src="./images/photo13.jpeg" alt="Our memory 13" loading="lazy">
-    <span class="photo-number">MEMORY 13</span>
-  </div>
-
-  <div class="gallery-item">
-    <img src="./images/photo14.jpeg" alt="Our memory 14" loading="lazy">
-    <span class="photo-number">MEMORY 14</span>
-  </div>
-
-  <div class="gallery-item">
-    <img src="./images/photo15.jpeg" alt="Our memory 15" loading="lazy">
-    <span class="photo-number">MEMORY 15</span>
-  </div>
-
 </div>
 
 </section>
